@@ -1,3 +1,7 @@
+### v2.0.7 (Not yet released)
+#### Improvements
+- Upgraded peer dependencies
+
 ### v2.0.6 (2026-03-21)
 #### Improvements
 - Upgraded jQuery to v4.0
